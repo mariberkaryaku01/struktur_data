@@ -18,7 +18,7 @@ public static boolean isPos(int baris, int kolom) {
     return false;
 }
 
-public static void CekProsesPendakian(int tenaga, String jalur) {
+public static void CekProses(int tenaga, String jalur) {
     int baris = 5;
     int kolom = 11;
 
@@ -40,32 +40,36 @@ public static void CekProsesPendakian(int tenaga, String jalur) {
 
         if (baris < 0 || baris >= 6 || kolom < 0 || kolom >= 12 || peta[baris][kolom].equals("X")) {
             System.out.println("Jalur anda salah, anda masuk ke jurang/blank 45");
+        return;
         }
         tenaga--;    }
     }
-}
+
 
 if (baris == 0 && kolom == 0) {
-    if( tenaga >= 0) {System.out.println("Selamat Pendakian anda berhasil mencapai puncak Mahameru, sisa tenaga anda " + tenaga);
-    } else {System.out.println("Jalur anda benar, tapi tenaga anda tidak akan kuat, coba jalur lain atau sempatkan istirahat terlebih dahulu");
-    } else {System.out.println("Jalur aman, tapi Anda belum mencapai Puncak Mahameru.")
-    };
+if( tenaga >= 0) {
+System.out.println("Selamat Pendakian anda berhasil mencapai puncak Mahameru, sisa tenaga anda " + tenaga);
+    }
+    else {System.out.println("Jalur anda benar, tapi tenaga anda tidak akan kuat, coba jalur lain atau sempatkan istirahat terlebih dahulu");
+    }
+    } else {System.out.println("Jalur aman, tapi Anda belum mencapai Puncak Mahameru.");
+    }
 }
 
 public static void main(String[] args) {
     System.out.println("Sistem Pengecekan Jalur Pendakian Semeru");
-    System.out.println{"Soal 1:"}
-    CekProsesPendakian(12,"LLLLLUUULrLDDLDrUULLLUUU")
+    System.out.println("Soal 1:");
+    CekProses(12,"LLLLLUUULrLDDLDrUULLLUUU");
 
-    System.out.println{"Soal 2:"}
-    CekProsesPendakian(100,"LLLLLUUULLDDDrLUULLLUUU")
+    System.out.println("Soal 2:");
+    CekProses(100,"LLLLLUUULLDDDrLUULLLUUU");
 
-    System.out.println{"Soal 3:"}
-    CekProsesPendakian(15,"LLLLUUUUR")
+    System.out.println("Soal 3:");
+    CekProses(15,"LLLLUUUUR");
 
-    System.out.println{"Soal 4:"}
-    CekProsesPendakian(10,"LLLLLUUULLDDLDUULLLUUU")
+    System.out.println("Soal 4:");
+    CekProses(10,"LLLLLUUULLDDLDUULLLUUU");
 
-    System.out.println("------------------------------------")
+    System.out.println("------------------------------------");
 }
 }
